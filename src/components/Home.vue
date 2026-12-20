@@ -6,6 +6,7 @@ import HomeTitle from './HomeTitle.vue';
 <template>
     <HomeTitle />
     <p>This is home page</p>
+    <p>This is home branch</p>
 </template>
 
 <script setup>
